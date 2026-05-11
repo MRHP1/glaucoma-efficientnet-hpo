@@ -1,0 +1,72 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+.venv/
+env/
+.env/
+
+# ========================
+# Jupyter Notebook
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# Dataset & Images (large files)
+# ========================
+Glaucoma-datasets/
+Optic_disc/
+
+# ========================
+# Trained Models (large binary files)
+# ========================
+*.keras
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.onnx
+hpo_training/compare_*/
+HPO/hpo_ckpt/
+
+# ========================
+# Optuna / HPO artifacts
+# ========================
+*.db
+*.sqlite3
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS generated files
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Misc
+# ========================
+*.log
+*.tmp
+*.bak
